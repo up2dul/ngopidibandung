@@ -5897,7 +5897,7 @@
     {
       "type": "Cafe",
       "properties": {
-        "id": 191,
+        "id": 192,
         "name": "Toko Kopi TUKU - Ambon",
         "address": "Jl. Ambon No.8a, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115",
         "operationalHours": "Mon - Thu: 07:00 - 21:00\nFri: 07:00 - 11:40 && 12:40 - 21:00 \nSat - Sun: 07:00 - 21:00",
@@ -5928,7 +5928,7 @@
     {
       "type": "Cafe",
       "properties": {
-        "id": 192,
+        "id": 193,
         "name": "TOMORO COFFEE - Cikutra",
         "address": "Jl. Cikutra No.143, RT.002/RW.04, Neglasari, Kec. Cibeunying Kaler, Kota Bandung, Jawa Barat 40124",
         "operationalHours": "Everyday: 08.00 - 21.00",
@@ -5959,7 +5959,7 @@
     {
       "type": "Cafe",
       "properties": {
-        "id": 193,
+        "id": 194,
         "name": "Pivot Coffee",
         "address": "Jl. Cikutra No.168, Sukapada, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40124",
         "operationalHours": "Mon - Sat: 10.00 - 21:00\nSun: Closed",
@@ -5990,7 +5990,7 @@
     {
       "type": "Cafe",
       "properties": {
-        "id": 194,
+        "id": 195,
         "name": "Meatree Coffee",
         "address": "Jl. Cisokan No.2A, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
         "operationalHours": "Everyday: 15.00 - 23.00",
@@ -6021,7 +6021,7 @@
     {
       "type": "Cafe",
       "properties": {
-        "id": 195,
+        "id": 196,
         "name": "Righthands Coffee",
         "address": "Jl. Cisokan No.8C, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
         "operationalHours": "Everyday: 10.00 - 21.00",
