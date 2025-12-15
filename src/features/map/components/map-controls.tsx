@@ -141,6 +141,7 @@ export default function MapControls({
               className="rounded-xl bg-card shadow-lg border border-border/50 hover:bg-muted"
               onClick={handleLocate}
               disabled={isLocating}
+              aria-label={labels.myLocation}
             >
               <Locate className="h-5 w-5 text-foreground" />
             </Button>
@@ -157,6 +158,7 @@ export default function MapControls({
               size="icon"
               className="rounded-xl bg-card shadow-lg border border-border/50 hover:bg-muted"
               onClick={onReset}
+              aria-label={labels.reset}
             >
               <Navigation className="h-5 w-5 text-foreground" />
             </Button>
