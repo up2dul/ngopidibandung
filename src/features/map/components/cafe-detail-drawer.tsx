@@ -367,52 +367,54 @@ export default function CafeDetailDrawer({ cafe, onClose, language, userLocation
                           <Info className="h-5 w-5 text-primary" />
                           {language === "id" ? "Informasi WFC" : "WFC Information"}
                         </DialogTitle>
-                        <DialogDescription className="text-sm lg:text-base text-start leading-relaxed pt-2 space-y-3">
-                          <div>{copy.wfcTooltip}</div>
+                        <DialogDescription asChild className="text-sm lg:text-base text-start leading-relaxed pt-2 space-y-3">
+                          <div>
+                            {copy.wfcTooltip && <div>{copy.wfcTooltip}</div>}
 
-                          {isAcceptable && (
-                            <div className="rounded-lg bg-amber-500/10 border border-amber-500/20 p-3 mt-3">
-                              <div className="font-semibold text-amber-700 dark:text-amber-400 mb-2 text-sm">
-                                {language === "id" ? "⚠️ Keterbatasan:" : "⚠️ Limitations:"}
+                            {isAcceptable && (
+                              <div className="rounded-lg bg-amber-500/10 border border-amber-500/20 p-3 mt-3">
+                                <div className="font-semibold text-amber-700 dark:text-amber-400 mb-2 text-sm">
+                                  {language === "id" ? "⚠️ Keterbatasan:" : "⚠️ Limitations:"}
+                                </div>
+                                <ul className="text-xs lg:text-sm space-y-1.5 text-muted-foreground">
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Koneksi WiFi mungkin lambat atau tidak stabil" : "WiFi connection might be slow or unstable"}</span>
+                                  </li>
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Colokan listrik terbatas atau tidak tersedia" : "Limited or no power outlets available"}</span>
+                                  </li>
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Suasana mungkin ramai atau kurang kondusif" : "Atmosphere might be crowded or less conducive"}</span>
+                                  </li>
+                                </ul>
                               </div>
-                              <ul className="text-xs lg:text-sm space-y-1.5 text-muted-foreground">
-                                <li className="flex items-start gap-2">
-                                  <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Koneksi WiFi mungkin lambat atau tidak stabil" : "WiFi connection might be slow or unstable"}</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                  <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Colokan listrik terbatas atau tidak tersedia" : "Limited or no power outlets available"}</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                  <span className="text-amber-600 dark:text-amber-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Suasana mungkin ramai atau kurang kondusif" : "Atmosphere might be crowded or less conducive"}</span>
-                                </li>
-                              </ul>
-                            </div>
-                          )}
+                            )}
 
-                          {isWfcAble && (
-                            <div className="rounded-lg bg-emerald-500/10 border border-emerald-500/20 p-3 mt-3">
-                              <div className="flex font-semibold text-emerald-700 dark:text-emerald-400 mb-2 text-sm">
-                                <Check className="h-4 w-4 mr-2 my-auto" /> {language === "id" ? "Fasilitas:" : "Facilities:"}
+                            {isWfcAble && (
+                              <div className="rounded-lg bg-emerald-500/10 border border-emerald-500/20 p-3 mt-3">
+                                <div className="flex font-semibold text-emerald-700 dark:text-emerald-400 mb-2 text-sm">
+                                  <Check className="h-4 w-4 mr-2 my-auto" /> {language === "id" ? "Fasilitas:" : "Facilities:"}
+                                </div>
+                                <ul className="text-xs lg:text-sm space-y-1.5 text-muted-foreground">
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Koneksi WiFi cepat dan stabil" : "Fast and stable WiFi connection"}</span>
+                                  </li>
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Colokan listrik tersedia" : "Power outlets available"}</span>
+                                  </li>
+                                  <li className="flex items-start gap-2">
+                                    <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
+                                    <span>{language === "id" ? "Suasana nyaman untuk bekerja" : "Comfortable working atmosphere"}</span>
+                                  </li>
+                                </ul>
                               </div>
-                              <ul className="text-xs lg:text-sm space-y-1.5 text-muted-foreground">
-                                <li className="flex items-start gap-2">
-                                  <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Koneksi WiFi cepat dan stabil" : "Fast and stable WiFi connection"}</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                  <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Colokan listrik tersedia" : "Power outlets available"}</span>
-                                </li>
-                                <li className="flex items-start gap-2">
-                                  <span className="text-emerald-600 dark:text-emerald-400 mt-0.5">•</span>
-                                  <span>{language === "id" ? "Suasana nyaman untuk bekerja" : "Comfortable working atmosphere"}</span>
-                                </li>
-                              </ul>
-                            </div>
-                          )}
+                            )}
+                          </div>
                         </DialogDescription>
                       </DialogHeader>
                     </DialogContent>

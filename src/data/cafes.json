@@ -5893,6 +5893,192 @@
           -6.9413028
         ]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 191,
+        "name": "Toko Kopi TUKU - Ambon",
+        "address": "Jl. Ambon No.8a, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115",
+        "operationalHours": "Mon - Thu: 07:00 - 21:00\nFri: 07:00 - 11:40 && 12:40 - 21:00 \nSat - Sun: 07:00 - 21:00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://www.tuku.coffee/",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Wi-Fi Not Available",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "Smoking sama Non-Smoking area bercampur jadi tidak nyaman",
+        "keyTakeaway": "Non-WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/Toko+Kopi+TUKU+-+Ambon/@-6.9074775,107.6182402,17z/data=!4m15!1m8!3m7!1s0x2e68e7006d20db07:0x7713c83bc563bb27!2sToko+Kopi+TUKU+-+Ambon!8m2!3d-6.9074775!4d107.6182402!10e1!16s%2Fg%2F11x34cbwf2!3m5!1s0x2e68e7006d20db07:0x7713c83bc563bb27!8m2!3d-6.9074775!4d107.6182402!16s%2Fg%2F11x34cbwf2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/tokokopituku/",
+        "coordinatesText": "-6.9074775, 107.6182402"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6182402, -6.9074775]
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 192,
+        "name": "TOMORO COFFEE - Cikutra",
+        "address": "Jl. Cikutra No.143, RT.002/RW.04, Neglasari, Kec. Cibeunying Kaler, Kota Bandung, Jawa Barat 40124",
+        "operationalHours": "Everyday: 08.00 - 21.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "-",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Available - Fast",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Not Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "",
+        "keyTakeaway": "WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/TOMORO+COFFEE+-+Cikutra/@-6.898228,107.643469,17z/data=!4m16!1m9!3m8!1s0x2e68e72b343e501d:0x464fdd0e8336a1a5!2sTOMORO+COFFEE+-+Cikutra!8m2!3d-6.898228!4d107.643469!9m1!1b1!16s%2Fg%2F11l3192dws!3m5!1s0x2e68e72b343e501d:0x464fdd0e8336a1a5!8m2!3d-6.898228!4d107.643469!16s%2Fg%2F11l3192dws?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/tomorocoffee.id/",
+        "coordinatesText": "-6.898228, 107.643469"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.643469, -6.898228]
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 193,
+        "name": "Pivot Coffee",
+        "address": "Jl. Cikutra No.168, Sukapada, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40124",
+        "operationalHours": "Mon - Sat: 10.00 - 21:00\nSun: Closed",
+        "priceRange": "Start From 25K",
+        "menuLink": "-",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Available - Fine",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "Paid",
+        "notes": "Biasanya banyak mahasiswa yg sering nugas di sini, ruangannya nyaman ber-AC dan ada 4 lantai.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Pivot+Coffee/@-6.8996084,107.6435499,17z/data=!4m6!3m5!1s0x2e68e720603147e9:0x136c890474f0acd8!8m2!3d-6.8996084!4d107.6435499!16s%2Fg%2F11h80dk04y?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/pivotcoffee/",
+        "coordinatesText": "-6.8996084, 107.6435499"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6435499, -6.8996084]
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 194,
+        "name": "Meatree Coffee",
+        "address": "Jl. Cisokan No.2A, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
+        "operationalHours": "Everyday: 15.00 - 23.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://drive.google.com/file/d/1Travx_sS0e_-QHBa_TrS5DFHv3m6om6y/view",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "",
+        "connection": "Wi-Fi Not Available",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Not Available",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "-",
+        "notes": "Tempatnya cozy bgt penuh tanaman, cocok buat nongkrong tapi tongkrongan kecil. Untuk parkir tidak ada lahannya jadi dipinggir jalan itupun untuk motor.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Meatree+Coffee/@-6.9052851,107.6340642,17z/data=!4m8!3m7!1s0x2e68e71095d4210d:0x9bf974a6de88db98!8m2!3d-6.9052851!4d107.6340642!9m1!1b1!16s%2Fg%2F11lszrf8y7?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/meatree.coffee/",
+        "coordinatesText": "-6.9052851, 107.6340642"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6340642, -6.9052851]
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 195,
+        "name": "Righthands Coffee",
+        "address": "Jl. Cisokan No.8C, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
+        "operationalHours": "Everyday: 10.00 - 21.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://www.instagram.com/stories/highlights/18347545045068666/?hl=en",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "",
+        "connection": "Available - Fine",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "Paid",
+        "notes": "Tempat parkirnya kurang luas karena emang dipinggir jalan banget.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Righthands+Coffee/@-6.9052758,107.6340262,17z/data=!4m6!3m5!1s0x2e68e7b816d32999:0x227a09c557f15fb8!8m2!3d-6.906057!4d107.6344331!16s%2Fg%2F11gf5mvpz2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/righthandscoffee/?hl=en",
+        "coordinatesText": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": []
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 196,
+        "name": "Kopi Calf Signature Supratman Bandung",
+        "address": "Jl. Supratman No.36, Sukamaju, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40114",
+        "operationalHours": "Mon - Thu: 08:00 - 22:00\nFri - Sun: 08:00 - 00:00",
+        "priceRange": "Start From 20K",
+        "menuLink": "https://gofood.co.id/bandung/restaurant/kopi-calf-supratman-bandung-36654303-1df3-477b-a21c-9d01cf8a3473?as=gmaps",
+        "cashAccepted": false,
+        "cashlessAccepted": true,
+        "serviceTax": "10%",
+        "connection": "Available - Fast",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "",
+        "keyTakeaway": "WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/Kopi+Calf+Signature+Supratman+Bandung/@-6.9107497,107.6330174,17z/data=!4m6!3m5!1s0x2e68e7b7d2e8e085:0x6cecff601dbdcde4!8m2!3d-6.9107497!4d107.6330174!16s%2Fg%2F11vxh6d6w7?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/kopicalf/?hl=en",
+        "coordinatesText": "-6.9107497, 107.6330174"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6330174, -6.9107497]
+      }
     }
   ]
 }

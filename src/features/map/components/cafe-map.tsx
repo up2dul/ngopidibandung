@@ -97,8 +97,8 @@ const CafeMap = forwardRef<MapHandle, CafeMapProps>(function CafeMap(
 
   const getTileLayer = (type: SupportedTheme, L: any) => {
     const urls: Record<SupportedTheme, string> = {
-      light: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-      dark: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+      light: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.webp",
+      dark: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.webp",
     }
 
     return L.tileLayer(urls[type], {
@@ -301,7 +301,7 @@ const CafeMap = forwardRef<MapHandle, CafeMapProps>(function CafeMap(
       const shifted = shiftCoordinate(coordinates[1], coordinates[0]);
       const lat = shifted.lat
       const lng = shifted.lng
-      
+
       const key = `${Math.floor(lat / cellSize)}-${Math.floor(lng / cellSize)}`
       const existing = clusters.get(key)
       if (existing) {
