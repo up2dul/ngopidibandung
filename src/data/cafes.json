@@ -5924,6 +5924,37 @@
         "type": "Point",
         "coordinates": [107.6182402, -6.9074775]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 192,
+        "name": "TOMORO COFFEE - Cikutra",
+        "address": "Jl. Cikutra No.143, RT.002/RW.04, Neglasari, Kec. Cibeunying Kaler, Kota Bandung, Jawa Barat 40124",
+        "operationalHours": "Everyday: 08.00 - 21.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "-",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Available - Fast",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Not Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "",
+        "keyTakeaway": "WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/TOMORO+COFFEE+-+Cikutra/@-6.898228,107.643469,17z/data=!4m16!1m9!3m8!1s0x2e68e72b343e501d:0x464fdd0e8336a1a5!2sTOMORO+COFFEE+-+Cikutra!8m2!3d-6.898228!4d107.643469!9m1!1b1!16s%2Fg%2F11l3192dws!3m5!1s0x2e68e72b343e501d:0x464fdd0e8336a1a5!8m2!3d-6.898228!4d107.643469!16s%2Fg%2F11l3192dws?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/tomorocoffee.id/",
+        "coordinatesText": "-6.898228, 107.643469"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.643469, -6.898228]
+      }
     }
   ]
 }
