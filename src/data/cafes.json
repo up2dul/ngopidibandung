@@ -5859,6 +5859,40 @@
         "type": "Point",
         "coordinates": [107.6318843, -6.9333854]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 190,
+        "name": "Janji Jiwa Culture, Buah Batu Bandung",
+        "address": "Jl. Buah Batu No.163, Turangga, Kec. Lengkong, Kota Bandung, Jawa Barat 40265, Indonesia",
+        "operationalHours": "Mon - Sun: 06.00 - 03.00",
+        "priceRange": "Start From 18.000 IDR",
+        "menuLink": "https://gofood.co.id/bandung/restaurant/janji-jiwa-culture-buah-batu-d2739927-62df-4681-88b3-c4688c37fbf8",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "10%",
+        "connection": "Available",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "",
+        "keyTakeaway": "House of Good Vibes, collaboration space",
+        "mapUrl": "https://maps.google.com/?cid=9403678469737946980&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNl",
+        "instagram": "https://www.instagram.com/kopijanjijiwa/?hl=en",
+        "coordinatesText": "-6.9413028, 107.6266941"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6266941,
+          -6.9413028
+        ]
+      }
     }
   ]
 }
