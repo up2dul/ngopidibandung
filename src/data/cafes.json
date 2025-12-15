@@ -5893,6 +5893,37 @@
           -6.9413028
         ]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 191,
+        "name": "Toko Kopi TUKU - Ambon",
+        "address": "Jl. Ambon No.8a, Citarum, Kec. Bandung Wetan, Kota Bandung, Jawa Barat 40115",
+        "operationalHours": "Mon - Thu: 07:00 - 21:00\nFri: 07:00 - 11:40 && 12:40 - 21:00 \nSat - Sun: 07:00 - 21:00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://www.tuku.coffee/",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Wi-Fi Not Available",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "Smoking sama Non-Smoking area bercampur jadi tidak nyaman",
+        "keyTakeaway": "Non-WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/Toko+Kopi+TUKU+-+Ambon/@-6.9074775,107.6182402,17z/data=!4m15!1m8!3m7!1s0x2e68e7006d20db07:0x7713c83bc563bb27!2sToko+Kopi+TUKU+-+Ambon!8m2!3d-6.9074775!4d107.6182402!10e1!16s%2Fg%2F11x34cbwf2!3m5!1s0x2e68e7006d20db07:0x7713c83bc563bb27!8m2!3d-6.9074775!4d107.6182402!16s%2Fg%2F11x34cbwf2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/tokokopituku/",
+        "coordinatesText": "-6.9074775, 107.6182402"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6182402, -6.9074775]
+      }
     }
   ]
 }
