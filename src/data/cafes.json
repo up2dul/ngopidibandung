@@ -5955,6 +5955,37 @@
         "type": "Point",
         "coordinates": [107.643469, -6.898228]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 193,
+        "name": "Pivot Coffee",
+        "address": "Jl. Cikutra No.168, Sukapada, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40124",
+        "operationalHours": "Mon - Sat: 10.00 - 21:00\nSun: Closed",
+        "priceRange": "Start From 25K",
+        "menuLink": "-",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "-",
+        "connection": "Available - Fine",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "Paid",
+        "notes": "Biasanya banyak mahasiswa yg sering nugas di sini, ruangannya nyaman ber-AC dan ada 4 lantai.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Pivot+Coffee/@-6.8996084,107.6435499,17z/data=!4m6!3m5!1s0x2e68e720603147e9:0x136c890474f0acd8!8m2!3d-6.8996084!4d107.6435499!16s%2Fg%2F11h80dk04y?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/pivotcoffee/",
+        "coordinatesText": "-6.8996084, 107.6435499"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6435499, -6.8996084]
+      }
     }
   ]
 }
