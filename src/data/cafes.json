@@ -6048,6 +6048,37 @@
         "type": "Point",
         "coordinates": []
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 196,
+        "name": "Kopi Calf Signature Supratman Bandung",
+        "address": "Jl. Supratman No.36, Sukamaju, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40114",
+        "operationalHours": "Mon - Thu: 08:00 - 22:00\nFri - Sun: 08:00 - 00:00",
+        "priceRange": "Start From 20K",
+        "menuLink": "https://gofood.co.id/bandung/restaurant/kopi-calf-supratman-bandung-36654303-1df3-477b-a21c-9d01cf8a3473?as=gmaps",
+        "cashAccepted": false,
+        "cashlessAccepted": true,
+        "serviceTax": "10%",
+        "connection": "Available - Fast",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "YES",
+        "parkingPaid": "Paid",
+        "notes": "",
+        "keyTakeaway": "WFC-able",
+        "mapUrl": "https://www.google.com/maps/place/Kopi+Calf+Signature+Supratman+Bandung/@-6.9107497,107.6330174,17z/data=!4m6!3m5!1s0x2e68e7b7d2e8e085:0x6cecff601dbdcde4!8m2!3d-6.9107497!4d107.6330174!16s%2Fg%2F11vxh6d6w7?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/kopicalf/?hl=en",
+        "coordinatesText": "-6.9107497, 107.6330174"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6330174, -6.9107497]
+      }
     }
   ]
 }
