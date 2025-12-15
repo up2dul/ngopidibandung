@@ -5986,6 +5986,68 @@
         "type": "Point",
         "coordinates": [107.6435499, -6.8996084]
       }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 194,
+        "name": "Meatree Coffee",
+        "address": "Jl. Cisokan No.2A, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
+        "operationalHours": "Everyday: 15.00 - 23.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://drive.google.com/file/d/1Travx_sS0e_-QHBa_TrS5DFHv3m6om6y/view",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "",
+        "connection": "Wi-Fi Not Available",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Not Available",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "-",
+        "notes": "Tempatnya cozy bgt penuh tanaman, cocok buat nongkrong tapi tongkrongan kecil. Untuk parkir tidak ada lahannya jadi dipinggir jalan itupun untuk motor.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Meatree+Coffee/@-6.9052851,107.6340642,17z/data=!4m8!3m7!1s0x2e68e71095d4210d:0x9bf974a6de88db98!8m2!3d-6.9052851!4d107.6340642!9m1!1b1!16s%2Fg%2F11lszrf8y7?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/meatree.coffee/",
+        "coordinatesText": "-6.9052851, 107.6340642"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [107.6340642, -6.9052851]
+      }
+    },
+    {
+      "type": "Cafe",
+      "properties": {
+        "id": 195,
+        "name": "Righthands Coffee",
+        "address": "Jl. Cisokan No.8C, Cicadas, Kec. Cibeunying Kidul, Kota Bandung, Jawa Barat 40121",
+        "operationalHours": "Everyday: 10.00 - 21.00",
+        "priceRange": "Start From 25K",
+        "menuLink": "https://www.instagram.com/stories/highlights/18347545045068666/?hl=en",
+        "cashAccepted": true,
+        "cashlessAccepted": true,
+        "serviceTax": "",
+        "connection": "Available - Fine",
+        "wifiSpeed": "",
+        "downloadSpeed": "",
+        "uploadSpeed": "",
+        "musala": "Available",
+        "parkingMotor": "YES",
+        "parkingCar": "NO",
+        "parkingPaid": "Paid",
+        "notes": "Tempat parkirnya kurang luas karena emang dipinggir jalan banget.",
+        "keyTakeaway": "Acceptable",
+        "mapUrl": "https://www.google.com/maps/place/Righthands+Coffee/@-6.9052758,107.6340262,17z/data=!4m6!3m5!1s0x2e68e7b816d32999:0x227a09c557f15fb8!8m2!3d-6.906057!4d107.6344331!16s%2Fg%2F11gf5mvpz2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+        "instagram": "https://www.instagram.com/righthandscoffee/?hl=en",
+        "coordinatesText": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": []
+      }
     }
   ]
 }
